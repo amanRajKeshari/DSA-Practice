@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/amanRajKeshari/DSA-Practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3255-find-the-power-of-k-size-subarrays-ii](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3255-find-the-power-of-k-size-subarrays-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/amanRajKeshari/DSA-Practice/tree/master/2351-first-letter-to-appear-twice) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/amanRajKeshari/DSA-Practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/amanRajKeshari/DSA-Practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3842-toggle-light-bulbs](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Hash Function
 |  |
 | ------- |
@@ -202,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3360-stone-removal-game](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3360-stone-removal-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/amanRajKeshari/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 ## String Matching
 |  |
 | ------- |
