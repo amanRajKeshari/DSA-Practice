@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1528-shuffle-string](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1528-shuffle-string) |
+| [1539-kth-missing-positive-number](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1539-kth-missing-positive-number) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0374-guess-number-higher-or-lower) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0501-find-mode-in-binary-search-tree) |
+| [1539-kth-missing-positive-number](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1539-kth-missing-positive-number) |
 ## Binary Tree
 |  |
 | ------- |
