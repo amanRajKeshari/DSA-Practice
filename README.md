@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0724-find-pivot-index) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0804-unique-morse-code-words](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0804-unique-morse-code-words) |
 | [1207-unique-number-of-occurrences](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1207-unique-number-of-occurrences) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0374-guess-number-higher-or-lower) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/amanRajKeshari/DSA-Practice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1539-kth-missing-positive-number](https://github.com/amanRajKeshari/DSA-Practice/tree/master/1539-kth-missing-positive-number) |
 ## Binary Tree
 |  |
